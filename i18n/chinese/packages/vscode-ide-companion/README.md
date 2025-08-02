@@ -21,4 +21,4 @@ Gemini CLI 伴侣扩展将 [Gemini CLI](https://github.com/google-gemini/gemini-
 
 # 服务条款和隐私声明
 
-安装此扩展即表示您同意[服务条款](../../docs/tos-privacy.md)。
+安装此扩展即表示您同意[服务条款](../../../docs/tos-privacy.md)。
